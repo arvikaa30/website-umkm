@@ -825,3 +825,9 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   background: #fee2e2;
   color: #991b1b;
 }
+
+/* ===== P10: Produk unggulan ===== */
+#produk-unggulan {
+  font-weight: 700;
+  color: var(--color-brand-primary, #6f3b1f);
+}
