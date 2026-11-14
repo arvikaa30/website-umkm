@@ -831,3 +831,76 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   font-weight: 700;
   color: var(--color-brand-primary, #6f3b1f);
 }
+
+/* ===== P11: Katalog produk interaktif (filter DOM) ===== */
+.section-heading { margin-bottom: var(--spacing-md); }
+.produk-status {
+  margin-bottom: var(--spacing-sm);
+  color: var(--color-text-muted);
+  font-weight: 700;
+}
+
+.filter-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-block: 1rem 1.5rem;
+}
+
+.filter-button {
+  padding: 0.65rem 1rem;
+  color: var(--color-text-default);
+  font-weight: 700;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-card);
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+.filter-button:hover {
+  color: var(--color-text-default);
+  background: var(--color-bg-highlight);
+  border-color: var(--color-brand-primary);
+}
+
+.filter-button:focus-visible {
+  border-color: var(--color-brand-primary);
+  outline: 3px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+.filter-button.is-active,
+.filter-button.is-active:hover {
+  color: var(--color-text-on-brand);
+  background: var(--color-brand-primary);
+  border-color: var(--color-brand-primary);
+}
+
+/* Kartu hasil render JavaScript */
+.product-grid-dinamis .product-card { padding-top: var(--spacing-lg); }
+.product-card .category-note { color: var(--color-text-accent); font-weight: 700; }
+.product-card .featured-badge,
+.product-card .stock-badge { align-self: flex-start; }
+
+.ghost-button {
+  align-self: flex-start;
+  margin-top: var(--spacing-sm);
+  padding: var(--spacing-xs) var(--spacing-md);
+  color: var(--color-brand-primary);
+  font-size: 0.875rem;
+  background: transparent;
+  border: 1px solid var(--color-brand-primary);
+}
+.ghost-button:hover {
+  color: var(--color-text-on-brand);
+  background: var(--color-brand-primary);
+}
+
+.empty-state {
+  grid-column: 1 / -1;
+  padding: var(--spacing-md);
+  color: var(--color-text-muted);
+  background: var(--color-bg-surface);
+  border: 1px dashed var(--color-text-muted);
+  border-radius: var(--radius-md);
+}
