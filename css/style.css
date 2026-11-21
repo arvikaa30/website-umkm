@@ -904,3 +904,60 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   border: 1px dashed var(--color-text-muted);
   border-radius: var(--radius-md);
 }
+
+/* ---- 5e. P12: VALIDASI FORM, STATUS, DAN PANEL PREFERENSI ---- */
+.field-error,
+.form-feedback {
+  margin: 0;
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.field-error { min-height: 1.4rem; margin-top: var(--spacing-xs); }
+
+
+.field-error:not(:empty)::before {
+  content: "\26A0\FE0E  Perhatian: ";
+}
+
+[aria-invalid="true"] {
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgb(185 28 28 / 15%);
+}
+
+
+fieldset:has(input[aria-invalid="true"]) {
+  border-color: #b91c1c;
+  box-shadow: 0 0 0 3px rgb(185 28 28 / 15%);
+}
+input[type="radio"][aria-invalid="true"],
+input[type="checkbox"][aria-invalid="true"] {
+  box-shadow: none;
+  outline: 2px solid #b91c1c;
+  outline-offset: 2px;
+}
+
+.form-feedback:empty { display: none; }
+.form-feedback.success { color: #166534; }
+#status-preferensi,
+#status-newsletter { color: var(--color-text-muted); font-weight: 400; }
+#status-newsletter.success { color: #166534; font-weight: 700; }
+
+.field .checkbox-label,
+.checkbox-label { font-weight: 400; }
+.checkbox-label input[type="checkbox"] { margin-right: var(--spacing-sm); }
+
+.kontak-side {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+  min-width: 0;
+}
+.panel-note { margin-top: 0; color: var(--color-text-muted); font-size: 0.9375rem; }
+.preferensi-card fieldset { margin-bottom: var(--spacing-md); }
+.preferensi-card .form-actions { justify-content: flex-start; margin-bottom: var(--spacing-md); }
+.preferensi-card .ghost-button { align-self: auto; margin-top: 0; }
+.newsletter-card { margin-top: var(--spacing-lg); }
+.newsletter-card .form-actions { justify-content: flex-start; }
+.newsletter-card .ghost-button { align-self: auto; margin-top: 0; }
+.newsletter-card .field { max-width: 32rem; }
