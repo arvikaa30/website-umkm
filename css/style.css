@@ -216,7 +216,7 @@ p { margin-block: 0 var(--spacing-md); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar::before { transform: translateY(7px) rotate(45deg); }
 .nav-toggle[aria-expanded="true"] .nav-toggle-bar::after { transform: translateY(-7px) rotate(-45deg); }
 
-/* Daftar menu: tanpa JS tetap tampil; dengan JS tersembunyi di mobile sampai tombol ditekan */
+
 .nav ul {
   display: flex;
   flex-basis: 100%;
@@ -251,7 +251,7 @@ p { margin-block: 0 var(--spacing-md); }
 .page { padding-block: var(--spacing-xl); }
 main > section { padding-block: var(--space-section); }
 
-/* Profil: dua kolom */
+
 .profil-inner {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
@@ -313,7 +313,7 @@ button:hover {
   background: var(--color-bg-interactive-hover);
 }
 
-/* Tombol di atas hero (latar brand): terang di atas gelap */
+
 .hero .cta-button,
 .hero button {
   color: var(--color-text-default);
@@ -342,7 +342,7 @@ button:hover {
 .preview-card { padding: var(--spacing-lg); }
 .media-card { padding: var(--spacing-md); }
 
-/* Grid daftar kartu */
+
 .menu-grid,
 .product-grid,
 .gallery-grid {
@@ -351,10 +351,10 @@ button:hover {
   gap: var(--spacing-lg);
 }
 
-/* Produk baru: Grid satu kolom selebar 26rem */
+
 .menu-grid.menu-grid-new { grid-template-columns: minmax(0, 26rem); }
 
-/* Produk baru: lebih besar dari kartu lain, foto ukuran asli, teks di bawah foto */
+
 .menu-grid-new .pic {
   aspect-ratio: auto;
   background: var(--color-bg-surface);
@@ -370,7 +370,7 @@ button:hover {
 .menu-grid-new .card-body h3 { font-size: 1.125rem; }
 .menu-grid-new .card-body b { font-size: 1.5rem; }
 
-/* Positioning: .pic = containing block untuk .badge (position: absolute) */
+
 .pic {
   position: relative;
   aspect-ratio: 4 / 3;
@@ -409,7 +409,7 @@ button:hover {
 }
 
 .product-thumb {
-  display: none; /* Produk Pilihan tanpa gambar */
+  display: none; 
   width: 100%;
   aspect-ratio: 4 / 3;
   object-fit: cover;
@@ -435,14 +435,13 @@ button:hover {
   border-radius: 999px;
 }
 
-/* Kartu produk */
-/* Positioning: .product-card = containing block untuk .product-badge (position: absolute) */
+
 .product-card {
   position: relative;
   display: flex;
   flex-direction: column;
   gap: var(--spacing-sm);
-  padding-top: 3.5rem; /* ruang aman agar badge tidak menutupi judul */
+  padding-top: 3.5rem; 
 }
 .product-card h3,
 .product-card p { margin: 0; }
@@ -571,7 +570,7 @@ audio { display: block; width: 100%; max-width: 32rem; }
 .value-list li:last-child { margin-bottom: 0; }
 .value-list strong { display: block; color: var(--color-text-accent); }
 
-/* Judul bagian menu: judul kiri, pengantar kanan */
+
 .heading {
   display: flex;
   flex-wrap: wrap;
@@ -679,7 +678,7 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
 .galeri-intro p:last-child,
 .kontak-intro p:last-child { margin-bottom: 0; }
 
-/* Tentang: teks di kiri, foto biji kopi ukuran sedang di kanan */
+
 .page-intro { padding-block: var(--space-section); }
 .page-intro .page-intro-inner {
   display: grid;
@@ -699,7 +698,7 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   box-shadow: 0 1rem 2rem rgb(47 33 24 / 0.18);
 }
 
-/* Tentang: bagian "Kenapa pilih" di latar lebih gelap, daftar berupa kartu bergaris kiri */
+
 .page-intro + section {
   padding-block: var(--space-section);
   background: var(--color-bg-section-alt);
@@ -723,17 +722,17 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   border-radius: var(--radius-sm);
 }
 
-/* Beri jarak antarbagian di halaman dalam */
+
 .page > section + section { margin-top: var(--spacing-md); }
 
 /* 9. RESPONSIVE: breakpoint berbasis konten (mobile-first, min-width) */
 
-/* 42rem: galeri cukup lebar untuk 2 kolom */
+
 @media (min-width: 42rem) {
   .gallery-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
-/* 48rem: teks + gambar/form bisa bersisian; katalog 2 kolom */
+
 @media (min-width: 48rem) {
   .hero {
     grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
@@ -876,7 +875,7 @@ tbody td:last-child { color: var(--color-text-accent); font-weight: 700; white-s
   border-color: var(--color-brand-primary);
 }
 
-/* Kartu hasil render JavaScript */
+
 .product-grid-dinamis .product-card { padding-top: var(--spacing-lg); }
 .product-card .category-note { color: var(--color-text-accent); font-weight: 700; }
 .product-card .featured-badge,
@@ -961,3 +960,39 @@ input[type="checkbox"][aria-invalid="true"] {
 .newsletter-card .form-actions { justify-content: flex-start; }
 .newsletter-card .ghost-button { align-self: auto; margin-top: 0; }
 .newsletter-card .field { max-width: 32rem; }
+
+/* ===== P13: Katalog dari data/products.json (Fetch API) ===== */
+.catalog-status {
+  margin-bottom: var(--spacing-sm);
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--color-text-muted);
+  font-weight: 700;
+  background: var(--color-bg-surface);
+  border: 1px solid var(--color-border-default);
+  border-left-width: 0.3rem;
+  border-radius: var(--radius-sm);
+}
+.catalog-status.loading { color: #1e40af; background: #eff6ff; border-color: #1d4ed8; }
+.catalog-status.success { color: #166534; background: #f0fdf4; border-color: #16a34a; }
+.catalog-status.empty   { color: #92400e; background: #fffbeb; border-color: #d97706; }
+.catalog-status.error   { color: #991b1b; background: #fef2f2; border-color: #dc2626; }
+
+.catalog-thumb {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--color-bg-section-alt);
+  border-radius: var(--radius-sm);
+}
+
+.filter-button:disabled {
+  color: var(--color-text-muted);
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+.filter-button:disabled:hover {
+  background: var(--color-bg-surface);
+  border-color: var(--color-border-card);
+}

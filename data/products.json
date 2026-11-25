@@ -1,0 +1,72 @@
+[
+  {
+    "id": "kopi-tubruk-signature",
+    "nama": "Kopi Tubruk Signature",
+    "kategori": "Klasik",
+    "harga": 18000,
+    "stok": 24,
+    "unggulan": true,
+    "deskripsi": "Diseduh kasar ala tradisional, pekat, dan pahitnya tegas.",
+    "gambar": "assets/images/kopi-tubruk.jpg"
+  },
+  {
+    "id": "cold-brew-aren",
+    "nama": "Cold Brew Aren",
+    "kategori": "Fresh",
+    "harga": 22000,
+    "stok": 4,
+    "unggulan": true,
+    "deskripsi": "Diseduh dingin semalaman, halus di lidah, manis gula aren.",
+    "gambar": "assets/images/cold-brew-aren.jpg"
+  },
+  {
+    "id": "es-kopi-susu-gula-aren",
+    "nama": "Es Kopi Susu Gula Aren",
+    "kategori": "Creamy",
+    "harga": 20000,
+    "stok": 15,
+    "unggulan": false,
+    "deskripsi": "Kopi robusta, susu creamy, dan gula aren yang legit.",
+    "gambar": "assets/images/kopsu-aren.jpg"
+  },
+  {
+    "id": "caramel-macchiato",
+    "nama": "Caramel Macchiato",
+    "kategori": "Creamy",
+    "harga": 23000,
+    "stok": 9,
+    "unggulan": false,
+    "deskripsi": "Espresso lembut berlapis susu creamy dan saus karamel manis gurih.",
+    "gambar": "assets/images/caramel-macchiato.jpg"
+  },
+  {
+    "id": "matcha-espresso",
+    "nama": "Matcha Espresso",
+    "kategori": "Matcha",
+    "harga": 24000,
+    "stok": 0,
+    "unggulan": false,
+    "deskripsi": "Perpaduan matcha premium dan double shot espresso, pahit-manis seimbang.",
+    "gambar": "assets/images/matcha-kopi.jpg"
+  },
+  {
+    "id": "hazelnut-latte",
+    "nama": "Hazelnut Latte",
+    "kategori": "Creamy",
+    "harga": 21000,
+    "stok": 12,
+    "unggulan": false,
+    "deskripsi": "Espresso dengan susu creamy dan sentuhan sirup hazelnut yang harum.",
+    "gambar": "assets/images/hazelnut-latte.jpg"
+  },
+  {
+    "id": "raspberry-danish-latte",
+    "nama": "Raspberry Danish Latte",
+    "kategori": "Creamy",
+    "harga": 26000,
+    "stok": 3,
+    "unggulan": true,
+    "deskripsi": "Espresso, susu creamy, dan saus raspberry yang dituang bertingkat.",
+    "gambar": "assets/images/raspberry-latte.jpg"
+  }
+]
