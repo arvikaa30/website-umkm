@@ -1,4 +1,4 @@
-// ---------- Tombol promo (beranda) ----------
+// Tombol promo (beranda) 
 const promoButton = document.querySelector("#promoButton");
 
 if (promoButton) {
@@ -9,9 +9,7 @@ if (promoButton) {
 }
 
 
-// ---------- Menu hamburger (navigasi mobile) ----------
-// Class "js" menandai bahwa JavaScript aktif, sehingga CSS baru menyembunyikan
-// menu di layar sempit. Tanpa JavaScript, menu tetap tampil dan tidak ada tombol.
+// Menu hamburger (navigasi mobile) 
 document.documentElement.classList.add("js");
 
 const navToggle = document.querySelector(".nav-toggle");

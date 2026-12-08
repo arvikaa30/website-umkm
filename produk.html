@@ -3,12 +3,15 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Semua produk kopi Ngopa Ngopi lengkap dengan kategori dan daftar harga."
-    />
+    <meta name="description" content="Semua produk kopi Ngopa Ngopi lengkap dengan kategori, stok, dan daftar harga." />
     <title>Produk Ngopa Ngopi - Website UMKM</title>
     <link rel="icon" type="image/png" href="assets/images/logo.png" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+      crossorigin="anonymous"
+    />
     <link rel="stylesheet" href="css/style.css" />
     <script type="module" src="js/catalog-api.js"></script>
   </head>
@@ -20,7 +23,7 @@
         <a class="brand" href="index.html"><img class="brand-logo" src="assets/images/logo.png" width="36" height="36" alt="" />Ngopa Ngopi</a>
         <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="menu-navigasi" aria-label="Buka menu navigasi"><span class="nav-toggle-bar" aria-hidden="true"></span></button>
         <ul id="menu-navigasi">
-          <li><a href="index.html">Beranda</a></li>
+          <li><a  href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
           <li><a aria-current="page" href="produk.html">Produk</a></li>
           <li><a href="galeri.html">Galeri</a></li>
@@ -29,185 +32,18 @@
       </nav>
     </header>
 
-    <main id="konten" class="page produk-page">
+    <main id="konten">
       <section class="produk-intro" aria-labelledby="produk-hero-title">
         <p class="eyebrow">Semua Produk</p>
         <h1 id="produk-hero-title">Produk Ngopa Ngopi</h1>
-        <p>
-          Pilih produk sesuai kebutuhan seduh harian, kantor, atau untuk
-          menemani waktu santai.
-        </p>
+        <p>Pilih produk sesuai kebutuhan seduh harian, kantor, atau untuk menemani waktu santai.</p>
       </section>
 
-      <section aria-labelledby="kategori-title">
-        <h2 id="kategori-title">Kategori Produk</h2>
-        <ul class="kategori-list">
-          <li><strong>Klasik</strong>Racikan tradisional dengan rasa bold dan pekat.</li>
-          <li><strong>Fresh</strong>Sajian dingin yang segar, cocok menemani santai.</li>
-          <li><strong>Creamy</strong>Perpaduan susu, gula aren, atau buah yang manis lembut.</li>
-          <li><strong>Matcha</strong>Racikan matcha premium untuk pencinta rasa hijau.</li>
-        </ul>
-      </section>
-
-      <section aria-labelledby="produk-pilihan-title">
-        <h2 id="produk-pilihan-title">Produk Pilihan</h2>
-        <div class="product-grid">
-          <article class="product-card">
-            <img width="800" height="600" class="product-thumb" src="assets/images/kopi-tubruk.jpg" alt="Kopi Tubruk Signature" loading="lazy" />
-            <span class="product-badge">Terlaris</span>
-            <h3>Kopi Tubruk Signature</h3>
-            <p>Diseduh kasar ala tradisional, pekat, dan pahitnya tegas.</p>
-            <p class="price">Rp18.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <img width="800" height="600" class="product-thumb" src="assets/images/cold-brew-aren.jpg" alt="Cold Brew Aren" loading="lazy" />
-            <span class="product-badge">Segar</span>
-            <h3>Cold Brew Aren</h3>
-            <p>Diseduh dingin semalaman, halus di lidah, manis gula aren.</p>
-            <p class="price">Rp22.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
-            </div>
-          </article>
-
-          <article class="product-card">
-            <img width="800" height="600" class="product-thumb" src="assets/images/kopsu-aren.jpg" alt="Es Kopi Susu Gula Aren" loading="lazy" />
-            <span class="product-badge">Hemat</span>
-            <h3>Es Kopi Susu Gula Aren</h3>
-            <p>Kopi robusta, susu creamy, dan gula aren yang legit.</p>
-            <p class="price">Rp20.000</p>
-            <div class="card-actions">
-              <a class="button" href="kontak.html">Tanya produk</a>
-              <a href="#harga-title">Lihat tabel harga</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section aria-labelledby="produk-title">
-        <h2 id="produk-title">Semua Produk</h2>
-
-        <p class="menu-baru-label">Baru diluncurkan</p>
-        <div class="menu-grid menu-grid-new">
-          <article class="card" data-category="creamy">
-            <div class="pic raspberry">
-              <span class="badge">Baru</span>
-              <img width="800" height="600"
-                src="assets/images/raspberry-latte.jpg"
-                alt="Raspberry Danish Latte: es kopi susu bertingkat dengan saus raspberry dan raspberry segar"
-                loading="lazy"
-              />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Raspberry Danish Latte</h3>
-                <p>Espresso, susu creamy, dan saus raspberry yang dituang bertingkat, ditutup raspberry segar di atasnya.</p>
-              </div>
-              <b>Rp26.000</b>
-            </div>
-          </article>
-        </div>
-
-        <p class="menu-lain-label">Produk lainnya</p>
-        <div class="menu-grid" id="menuGrid">
-          <article class="card" data-category="klasik">
-            <div class="pic klasik">
-              <img width="800" height="600" src="assets/images/kopi-tubruk.jpg" alt="Kopi Tubruk Signature" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Kopi Tubruk Signature</h3>
-                <p>Diseduh kasar ala tradisional, pekat, dan pahitnya tegas.</p>
-              </div>
-              <b>Rp18.000</b>
-            </div>
-          </article>
-
-          <article class="card" data-category="fresh">
-            <div class="pic fresh">
-              <img width="800" height="600" src="assets/images/cold-brew-aren.jpg" alt="Cold Brew Aren" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Cold Brew Aren</h3>
-                <p>Diseduh dingin semalaman, halus di lidah, manis gula aren.</p>
-              </div>
-              <b>Rp22.000</b>
-            </div>
-          </article>
-
-          <article class="card" data-category="creamy">
-            <div class="pic creamy">
-              <img width="800" height="600" src="assets/images/kopsu-aren.jpg" alt="Es Kopi Susu Gula Aren" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Es Kopi Susu Gula Aren</h3>
-                <p>Kopi robusta, susu creamy, dan gula aren yang legit.</p>
-              </div>
-              <b>Rp20.000</b>
-            </div>
-          </article>
-
-          <article class="card" data-category="creamy">
-            <div class="pic creamy">
-              <img width="800" height="600" src="assets/images/caramel-macchiato.jpg" alt="Caramel Macchiato" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Caramel Macchiato</h3>
-                <p>Espresso lembut berlapis susu creamy dan saus karamel manis gurih.</p>
-              </div>
-              <b>Rp23.000</b>
-            </div>
-          </article>
-
-          <article class="card" data-category="matcha">
-            <div class="pic matcha">
-              <img width="800" height="600" src="assets/images/matcha-kopi.jpg" alt="Matcha Espresso" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Matcha Espresso</h3>
-                <p>Perpaduan matcha premium dan double shot espresso, pahit-manis seimbang.</p>
-              </div>
-              <b>Rp24.000</b>
-            </div>
-          </article>
-
-          <article class="card" data-category="creamy">
-            <div class="pic creamy">
-              <img width="800" height="600" src="assets/images/hazelnut-latte.jpg" alt="Hazelnut Latte" loading="lazy" />
-            </div>
-            <div class="card-body">
-              <div>
-                <h3>Hazelnut Latte</h3>
-                <p>Espresso dengan susu creamy dan sentuhan sirup hazelnut yang harum.</p>
-              </div>
-              <b>Rp21.000</b>
-            </div>
-          </article>
-        </div>
-
-        <p class="empty-state" id="emptyState" hidden>
-          Belum ada produk untuk kategori ini.
-        </p>
-      </section>
-
-      <section class="product-section" aria-labelledby="katalog-title">
-        <div class="section-heading">
-          <p class="eyebrow">Katalog</p>
-          <h2 id="katalog-title">Katalog Produk Interaktif</h2>
-          <p id="catalog-status" class="catalog-status" role="status" aria-live="polite">Produk belum dimuat.</p>
-          <p id="produk-ringkasan">Menunggu data produk.</p>
-          <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
-        </div>
+      <section aria-labelledby="katalog-title">
+        <h2 id="katalog-title">Katalog Produk</h2>
+        <p id="catalog-status" class="catalog-status" role="status" aria-live="polite">Produk belum dimuat.</p>
+        <p id="produk-ringkasan">Menunggu data produk.</p>
+        <p id="produk-unggulan">Produk unggulan akan muncul setelah data dimuat.</p>
 
         <div class="filter-bar" role="group" aria-label="Filter kategori produk">
           <button type="button" class="filter-button is-active" data-filter="Semua" aria-pressed="true">Semua</button>
@@ -218,68 +54,69 @@
           <button type="button" class="filter-button" data-filter="Bundling" aria-pressed="false">Bundling</button>
         </div>
 
-        <div id="produk-dinamis" class="js-product-grid product-grid-dinamis" aria-live="polite"></div>
+        <p id="produk-baru-label" class="produk-label" hidden>Baru diluncurkan</p>
+        <div id="produk-baru" class="product-grid"></div>
+
+        <p id="produk-lain-label" class="produk-label" hidden>Produk lainnya</p>
+        <div id="produk-dinamis" class="product-grid" aria-live="polite"></div>
       </section>
 
       <section aria-labelledby="harga-title">
         <h2 id="harga-title">Daftar Harga</h2>
-
         <div class="table-scroll" role="region" aria-labelledby="daftar-harga-caption" tabindex="0">
           <table>
             <caption id="daftar-harga-caption">Daftar harga produk Ngopa Ngopi</caption>
-
             <thead>
-              <tr>
-                <th scope="col">Produk</th>
-                <th scope="col">Ukuran</th>
-                <th scope="col">Harga</th>
-              </tr>
+              <tr><th scope="col">Produk</th><th scope="col">Ukuran</th><th scope="col">Harga</th></tr>
             </thead>
-
             <tbody>
-              <tr>
-                <th scope="row">Raspberry Danish Latte</th>
-                <td>250 ml</td>
-                <td>Rp26.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Kopi Tubruk Signature</th>
-                <td>250 ml</td>
-                <td>Rp18.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Cold Brew Aren</th>
-                <td>250 ml</td>
-                <td>Rp22.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Es Kopi Susu Gula Aren</th>
-                <td>250 ml</td>
-                <td>Rp20.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Caramel Macchiato</th>
-                <td>250 ml</td>
-                <td>Rp23.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Matcha Espresso</th>
-                <td>250 ml</td>
-                <td>Rp24.000</td>
-              </tr>
-
-              <tr>
-                <th scope="row">Hazelnut Latte</th>
-                <td>250 ml</td>
-                <td>Rp21.000</td>
-              </tr>
+              <tr><th scope="row">Raspberry Danish Latte</th><td>250 ml</td><td>Rp 26.000</td></tr>
+              <tr><th scope="row">Kopi Tubruk Signature</th><td>250 ml</td><td>Rp 18.000</td></tr>
+              <tr><th scope="row">Cold Brew Aren</th><td>250 ml</td><td>Rp 22.000</td></tr>
+              <tr><th scope="row">Es Kopi Susu Gula Aren</th><td>250 ml</td><td>Rp 20.000</td></tr>
+              <tr><th scope="row">Caramel Macchiato</th><td>250 ml</td><td>Rp 23.000</td></tr>
+              <tr><th scope="row">Matcha Espresso</th><td>250 ml</td><td>Rp 24.000</td></tr>
+              <tr><th scope="row">Hazelnut Latte</th><td>250 ml</td><td>Rp 21.000</td></tr>
             </tbody>
           </table>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+
+        <!-- Komponen Bootstrap: accordion (jawaban dibuka/ditutup lewat data-bs-toggle) -->
+        <div class="accordion" id="faqProduk">
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-pesan" aria-expanded="true" aria-controls="faq-pesan">
+                Bagaimana cara memesan produk?
+              </button>
+            </h3>
+            <div id="faq-pesan" class="accordion-collapse collapse show" data-bs-parent="#faqProduk">
+              <div class="accordion-body">Hubungi kami lewat <a href="kontak.html">halaman Kontak</a>. Admin akan mengonfirmasi stok dan jadwal pengambilan.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-habis" aria-expanded="false" aria-controls="faq-habis">
+                Bagaimana jika produk yang saya inginkan habis?
+              </button>
+            </h3>
+            <div id="faq-habis" class="accordion-collapse collapse" data-bs-parent="#faqProduk">
+              <div class="accordion-body">Produk dengan badge Habis sedang kosong. Tanyakan kapan tersedia lagi lewat halaman Kontak.</div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h3 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-jam" aria-expanded="false" aria-controls="faq-jam">
+                Jam berapa Ngopa Ngopi buka?
+              </button>
+            </h3>
+            <div id="faq-jam" class="accordion-collapse collapse" data-bs-parent="#faqProduk">
+              <div class="accordion-body">Setiap hari, 08.00 - 23.00 WIB.</div>
+            </div>
+          </div>
         </div>
       </section>
     </main>
@@ -291,5 +128,11 @@
     </footer>
 
     <script src="js/script.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+      crossorigin="anonymous"
+      defer
+    ></script>
   </body>
 </html>

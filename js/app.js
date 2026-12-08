@@ -2,7 +2,6 @@
 
 console.log("P11 JavaScript aktif");
 
-// ---------- Data produk Ngopa Ngopi ----------
 const produkUmkm = [
   {
     nama: "Kopi Tubruk Signature",
@@ -62,7 +61,7 @@ const produkUmkm = [
   },
 ];
 
-// ---------- Function 1: formatRupiah (P10) ----------
+// Function 1: formatRupiah (P10)
 function formatRupiah(nilai) {
   return new Intl.NumberFormat("id-ID", {
     style: "currency",
@@ -71,7 +70,7 @@ function formatRupiah(nilai) {
   }).format(nilai);
 }
 
-// ---------- Function 2: statusStok (P10) ----------
+// Function 2: statusStok (P10) 
 function statusStok(stok) {
   if (stok <= 0) {
     return { label: "Habis", className: "empty" };
@@ -84,7 +83,7 @@ function statusStok(stok) {
   return { label: "Tersedia", className: "" };
 }
 
-// ---------- Function 3: labelKategori (P10) ----------
+// Function 3: labelKategori (P10) 
 function labelKategori(kategori) {
   switch (kategori) {
     case "Klasik":
@@ -100,16 +99,13 @@ function labelKategori(kategori) {
   }
 }
 
-// ---------- P11: DOM selection ----------
-
-
+// P11: DOM selection 
 const produkGrid = document.querySelector("#produk-grid");
 const produkStatus = document.querySelector("#produk-status");
 const produkUnggulan = document.querySelector("#produk-unggulan");
 const tombolFilter = document.querySelectorAll("[data-filter]");
 
-// ---------- Function 4: buatElemenProduk ----------
-
+// Function 4: buatElemenProduk 
 function buatElemenProduk(produk) {
   const card = document.createElement("article");
   card.classList.add("product-card");
@@ -163,7 +159,7 @@ function buatElemenProduk(produk) {
   return card;
 }
 
-// ---------- Function 5: buatEmptyState ----------
+// Function 5: buatEmptyState 
 function buatEmptyState(kategori) {
   const empty = document.createElement("p");
   empty.classList.add("empty-state");
@@ -171,7 +167,7 @@ function buatEmptyState(kategori) {
   return empty;
 }
 
-// ---------- Function 6: renderProduk ----------
+// Function 6: renderProduk 
 function renderProduk(kategoriAktif = "Semua") {
   
   if (!produkGrid || !produkStatus) {
@@ -207,8 +203,6 @@ function renderProduk(kategoriAktif = "Semua") {
   produkStatus.textContent = `${produkTampil.length} produk ditampilkan.`;
 }
 
-// ---------- Ringkasan produk unggulan (P10, kini mengikuti filter) ----------
-
 function tampilkanUnggulan(produkTampil) {
   if (!produkUnggulan) {
     return;
@@ -220,13 +214,11 @@ function tampilkanUnggulan(produkTampil) {
     : "Tidak ada produk unggulan.";
 }
 
-// ---------- Event listener + classList pada tombol filter ----------
 tombolFilter.forEach((tombol) => {
   tombol.addEventListener("click", (event) => {
     const tombolAktif = event.currentTarget;
     const kategori = tombolAktif.dataset.filter;
 
-    // Hanya satu tombol yang boleh aktif.
     tombolFilter.forEach((item) => {
       item.classList.remove("is-active");
       item.setAttribute("aria-pressed", "false");
@@ -238,8 +230,7 @@ tombolFilter.forEach((tombol) => {
   });
 });
 
-// ---------- Render awal ----------
-
+// Render awal 
 if (produkGrid) {
   renderProduk();
 }

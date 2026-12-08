@@ -1,5 +1,16 @@
 [
   {
+    "id": "raspberry-danish-latte",
+    "nama": "Raspberry Danish Latte",
+    "kategori": "Creamy",
+    "harga": 26000,
+    "stok": 3,
+    "unggulan": true,
+    "deskripsi": "Espresso, susu creamy, dan saus raspberry yang dituang bertingkat.",
+    "gambar": "assets/images/rbrry.jpg",
+    "baru": true
+  },
+  {
     "id": "kopi-tubruk-signature",
     "nama": "Kopi Tubruk Signature",
     "kategori": "Klasik",
@@ -7,7 +18,8 @@
     "stok": 24,
     "unggulan": true,
     "deskripsi": "Diseduh kasar ala tradisional, pekat, dan pahitnya tegas.",
-    "gambar": "assets/images/kopi-tubruk.jpg"
+    "gambar": "assets/images/kopi-tubruk.jpg",
+    "baru": false
   },
   {
     "id": "cold-brew-aren",
@@ -17,7 +29,8 @@
     "stok": 4,
     "unggulan": true,
     "deskripsi": "Diseduh dingin semalaman, halus di lidah, manis gula aren.",
-    "gambar": "assets/images/cold-brew-aren.jpg"
+    "gambar": "assets/images/cold-brew-aren.jpg",
+    "baru": false
   },
   {
     "id": "es-kopi-susu-gula-aren",
@@ -27,7 +40,8 @@
     "stok": 15,
     "unggulan": false,
     "deskripsi": "Kopi robusta, susu creamy, dan gula aren yang legit.",
-    "gambar": "assets/images/kopsu-aren.jpg"
+    "gambar": "assets/images/kopsu-aren.jpg",
+    "baru": false
   },
   {
     "id": "caramel-macchiato",
@@ -37,7 +51,8 @@
     "stok": 9,
     "unggulan": false,
     "deskripsi": "Espresso lembut berlapis susu creamy dan saus karamel manis gurih.",
-    "gambar": "assets/images/caramel-macchiato.jpg"
+    "gambar": "assets/images/caramel-macchiato.jpg",
+    "baru": false
   },
   {
     "id": "matcha-espresso",
@@ -47,7 +62,8 @@
     "stok": 0,
     "unggulan": false,
     "deskripsi": "Perpaduan matcha premium dan double shot espresso, pahit-manis seimbang.",
-    "gambar": "assets/images/matcha-kopi.jpg"
+    "gambar": "assets/images/matcha-kopi.jpg",
+    "baru": false
   },
   {
     "id": "hazelnut-latte",
@@ -57,16 +73,7 @@
     "stok": 12,
     "unggulan": false,
     "deskripsi": "Espresso dengan susu creamy dan sentuhan sirup hazelnut yang harum.",
-    "gambar": "assets/images/hazelnut-latte.jpg"
-  },
-  {
-    "id": "raspberry-danish-latte",
-    "nama": "Raspberry Danish Latte",
-    "kategori": "Creamy",
-    "harga": 26000,
-    "stok": 3,
-    "unggulan": true,
-    "deskripsi": "Espresso, susu creamy, dan saus raspberry yang dituang bertingkat.",
-    "gambar": "assets/images/raspberry-latte.jpg"
+    "gambar": "assets/images/hazelnut-latte.jpg",
+    "baru": false
   }
 ]

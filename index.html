@@ -3,14 +3,11 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Ngopa Ngopi — kopi lokal UMKM Pekalongan untuk teman belajar, bekerja, dan bersantai."
-    />
+    <meta name="description" content="Ngopa Ngopi - kopi lokal UMKM Pekalongan untuk teman belajar, bekerja, dan bersantai." />
     <title>Ngopa Ngopi - Website UMKM</title>
     <link rel="icon" type="image/png" href="assets/images/logo.png" />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
+    <script type="module" src="js/catalog-api.js"></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -22,7 +19,7 @@
         <ul id="menu-navigasi">
           <li><a aria-current="page" href="index.html">Beranda</a></li>
           <li><a href="tentang.html">Tentang Kami</a></li>
-          <li><a href="produk.html">Produk</a></li>
+          <li><a  href="produk.html">Produk</a></li>
           <li><a href="galeri.html">Galeri</a></li>
           <li><a href="kontak.html">Kontak</a></li>
         </ul>
@@ -30,213 +27,46 @@
     </header>
 
     <main id="konten">
-      <!-- BERANDA -->
       <section id="beranda" class="hero" aria-labelledby="hero-title">
         <div class="hero-content">
           <p class="eyebrow">UMKM Pekalongan</p>
           <h1 id="hero-title">Ngopa Ngopi</h1>
-          <p class="lead">
-            Kopi lokal pilihan untuk teman belajar, bekerja, dan
-            bersantai — diseduh sederhana agar rasa aslinya tetap terasa.
-          </p>
-          <button id="promoButton" type="button" class="cta-button">
-            Lihat promo hari ini
-          </button>
+          <p class="lead">Kopi lokal pilihan untuk teman belajar, bekerja, dan bersantai, diseduh sederhana agar rasa aslinya tetap terasa.</p>
+          <button id="promoButton" type="button" class="cta-button">Lihat promo hari ini</button>
         </div>
-        <img width="800" height="600"
-          class="hero-image"
-          src="assets/images/beranda.jpg"
-          alt="Segelas Coffee Latte Ngopa Ngopi"
-        />
+        <img class="hero-image" width="800" height="600" src="assets/images/beranda.jpg" alt="Segelas Coffee Latte Ngopa Ngopi" />
       </section>
 
-      <!-- PROFIL SINGKAT -->
       <section id="profil" aria-labelledby="profil-title">
         <div class="profil-inner">
           <div>
             <p class="eyebrow">Profil Usaha</p>
             <h2 id="profil-title">Profil Singkat</h2>
-            <p>
-              Ngopa Ngopi merupakan UMKM kopi lokal yang menyediakan
-              berbagai pilihan minuman kopi dengan cita rasa yang khas.
-            </p>
-            <p>
-              Kami menggunakan bahan kopi lokal berkualitas dan
-              mengolahnya dengan cara sederhana agar rasa dan aroma kopi
-              tetap terasa.
-            </p>
+            <p>Ngopa Ngopi merupakan UMKM kopi lokal yang menyediakan berbagai pilihan minuman kopi dengan cita rasa yang khas.</p>
+            <p>Kami menggunakan bahan kopi lokal berkualitas dan mengolahnya dengan cara sederhana agar rasa dan aroma kopi tetap terasa.</p>
           </div>
           <ul class="value-list">
-            <li>
-              <strong>Kopi lokal</strong>
-              Biji kopi dari petani lokal, diolah tanpa bahan tambahan.
-            </li>
-            <li>
-              <strong>Harga terjangkau</strong>
-              Cocok untuk menemani aktivitas sehari-hari.
-            </li>
-            <li>
-              <strong>Racikan sederhana</strong>
-              Rasa dan aroma asli kopi tetap jadi fokus utama.
-            </li>
+            <li><strong>Kopi lokal</strong>Biji kopi pilihan dari petani lokal.</li>
+            <li><strong>Harga terjangkau</strong>Cocok untuk menemani aktivitas sehari-hari.</li>
+            <li><strong>Racikan sederhana</strong>Rasa dan aroma asli kopi tetap jadi fokus utama.</li>
           </ul>
         </div>
       </section>
 
-      <!-- MENU -->
-      <section id="menu" class="section" aria-labelledby="menu-title">
-        <div class="section-inner">
-          <div class="heading">
-            <div>
-              <p class="eyebrow dark">Menu Kami</p>
-              <h2 id="menu-title">Temukan favoritmu.</h2>
-            </div>
-            <p class="intro">
-              Dari kopi klasik sampai minuman segar, semuanya dibuat dari
-              bahan pilihan dengan rasa yang nyaman dinikmati.
-            </p>
-          </div>
-
-          <div class="menu-grid">
-            <article class="card" data-category="coffee">
-              <div class="pic coffee">
-                <img width="800" height="600"
-                  src="assets/images/kopi-tubruk.jpg"
-                  alt="Kopi Tubruk Signature"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Kopi Tubruk Signature</h3>
-                  <p>Diseduh kasar ala tradisional, pekat, dan pahitnya tegas.</p>
-                </div>
-                <b>Rp18.000</b>
-              </div>
-            </article>
-
-            <article class="card" data-category="coffee">
-              <div class="pic latte">
-                <img width="800" height="600"
-                  src="assets/images/cold-brew-aren.jpg"
-                  alt="Cold Brew Aren"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Cold Brew Aren</h3>
-                  <p>Diseduh dingin semalaman, halus di lidah, manis gula aren.</p>
-                </div>
-                <b>Rp22.000</b>
-              </div>
-            </article>
-
-            <article class="card" data-category="coffee">
-              <div class="pic cold">
-                <img width="800" height="600"
-                  src="assets/images/kopsu-aren.jpg"
-                  alt="Es Kopi Susu Gula Aren"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Es Kopi Susu Gula Aren</h3>
-                  <p>Kopi robusta, susu creamy, dan gula aren yang legit.</p>
-                </div>
-                <b>Rp20.000</b>
-              </div>
-            </article>
-
-            <article class="card" data-category="coffee">
-              <div class="pic caramel">
-                <img width="800" height="600"
-                  src="assets/images/caramel-macchiato.jpg"
-                  alt="Caramel Macchiato"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Caramel Macchiato</h3>
-                  <p>Espresso lembut berlapis susu creamy dan saus karamel manis gurih.</p>
-                </div>
-                <b>Rp23.000</b>
-              </div>
-            </article>
-
-            <article class="card" data-category="matcha">
-              <div class="pic matcha">
-                <img width="800" height="600"
-                  src="assets/images/matcha-kopi.jpg"
-                  alt="Matcha Espresso"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Matcha Espresso</h3>
-                  <p>Perpaduan matcha premium dan double shot espresso, pahit-manis seimbang.</p>
-                </div>
-                <b>Rp24.000</b>
-              </div>
-            </article>
-
-            <article class="card" data-category="coffee">
-              <div class="pic hazelnut">
-                <img width="800" height="600"
-                  src="assets/images/hazelnut-latte.jpg"
-                  alt="Hazelnut Latte"
-                  loading="lazy"
-                />
-              </div>
-              <div class="card-body">
-                <div>
-                  <h3>Hazelnut Latte</h3>
-                  <p>Espresso dengan susu creamy dan sentuhan sirup hazelnut yang harum.</p>
-                </div>
-                <b>Rp21.000</b>
-              </div>
-            </article>
-          </div>
+      <section id="unggulan" aria-labelledby="unggulan-title">
+        <div class="heading">
+          <p class="eyebrow">Pilihan Favorit</p>
+          <h2 id="unggulan-title">Produk Unggulan</h2>
         </div>
+        <div id="unggulan-grid" class="product-grid" aria-live="polite"></div>
+        <p id="unggulan-status" class="catalog-status" role="status">Memuat produk unggulan...</p>
+        <p class="section-actions"><a class="cta-button" href="produk.html">Lihat semua produk</a></p>
       </section>
 
-      <!-- KONTAK -->
-      <section id="kontak" class="contact" aria-labelledby="kontak-title">
-        <div class="kontak-inner">
-          <p class="eyebrow">Hubungi Kami</p>
-          <h2 id="kontak-title">Kontak Singkat</h2>
-
-          <dl class="kontak-card">
-            <div class="kontak-item">
-              <dt>Jam layanan</dt>
-              <dd>Setiap hari, 08.00 - 21.00 WIB</dd>
-            </div>
-            <div class="kontak-item">
-              <dt>Lokasi</dt>
-              <dd>Jl. Merdeka No. 12, Pekalongan, Jawa Tengah</dd>
-            </div>
-            <div class="kontak-item">
-              <dt>WhatsApp</dt>
-              <dd>
-                <a href="https://wa.me/6288980173718" target="_blank" rel="noopener"
-                  >0889-8017-3718</a
-                >
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </section>
-
-       <aside class="aside-note" aria-labelledby="aside-title">
+      <aside class="aside-note" aria-labelledby="aside-title">
         <h2 id="aside-title">Lagi Cari Tempat Buat Ngopi?</h2>
-        <p>
-          Mampir aja ke Ngopa Ngopi. 
-          Nikmati kopi lokal dengan suasana yang adem dan santai. 
-          Cocok buat ngobrol, nugas, atau sekadar ngopi sambil menikmati suasana.
-        </p>
+        <p>Mampir aja ke Ngopa Ngopi. Nikmati kopi lokal dengan suasana yang adem dan santai, cocok buat ngobrol, nugas, atau sekadar ngopi.</p>
+        <a class="cta-button" href="kontak.html">Hubungi kami</a>
       </aside>
     </main>
 

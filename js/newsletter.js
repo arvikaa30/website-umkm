@@ -1,9 +1,5 @@
 "use strict";
 
-/*
- * P12 - Newsletter ringan: validasi email + simpan email terakhir di localStorage.
- * Dibungkus IIFE dan memakai key sendiri, sehingga tidak bentrok dengan js/form.js.
- */
 (function () {
   const formNewsletter = document.querySelector("#form-newsletter");
   const inputEmail = document.querySelector("#email-newsletter");

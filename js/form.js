@@ -2,7 +2,7 @@
 
 
 (function () {
-  // ---------- DOM selection  ----------
+  // DOM selection  
   const form = document.querySelector("#form-kontak");
   const preview = document.querySelector("#preview-form");
   const formFeedback = document.querySelector("#form-feedback");
@@ -63,7 +63,7 @@
     pesan: "Pesan",
   };
 
-  // ---------- Helper pesan error ----------
+  // Helper pesan error 
   function getFieldError(field) {
     const validity = field.validity;
     const adalahTeks = ["text", "email", "tel", "textarea"].includes(field.type);
@@ -145,7 +145,7 @@
     formFeedback.classList.toggle("success", sukses);
   }
 
-  // ---------- Preview (hanya untuk data valid) ----------
+  // Preview (hanya untuk data valid) 
   function tampilkanPreview() {
     const data = new FormData(form);
     const telepon = data.get("telepon")?.toString().trim() || "-";
@@ -163,11 +163,10 @@
     setFeedback("Form valid. Preview berhasil dibuat.", true);
   }
 
-  // ---------- Submit: validasi + focus management ----------
+  // Submit: validasi + focus management 
   form.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    // Jalankan semua validasi (tanpa berhenti di error pertama) agar semua pesan muncul sekaligus.
     const hasilField = fields.map((field) => validasiField(field));
     const topikValid = validasiTopik();
     const semuaValid = hasilField.every(Boolean) && topikValid;
@@ -192,7 +191,7 @@
     muatPreferensi({ senyap: true });
   });
 
-  // ---------- Umpan balik saat mengetik (tidak memindahkan fokus) ----------
+  // Umpan balik saat mengetik (tidak memindahkan fokus) 
   fields.forEach((field) => {
     const event = field.tagName === "SELECT" || field.type === "checkbox" ? "change" : "input";
 
@@ -211,7 +210,7 @@
     input.addEventListener("change", validasiTopik);
   });
 
-  // ---------- localStorage + JSON ----------
+  // localStorage + JSON 
   function setStatusPreferensi(teks) {
     if (statusPreferensi) statusPreferensi.textContent = teks;
   }
@@ -254,7 +253,6 @@
         throw new Error("Bentuk data preferensi tidak valid.");
       }
 
-      // Terapkan nilai hanya jika opsinya memang ada di form (data lama bisa tidak cocok).
       if (paketSelect && Array.from(paketSelect.options).some((opt) => opt.value === preferensi.paket)) {
         paketSelect.value = preferensi.paket;
       }

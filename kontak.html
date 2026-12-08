@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Hubungi Ngopa Ngopi untuk pemesanan, kerja sama, dan informasi produk." />
     <title>Kontak Ngopa Ngopi - Website UMKM</title>
     <link rel="icon" type="image/png" href="assets/images/logo.png" />
     <link rel="stylesheet" href="css/style.css" />
-    <script src="js/app.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#konten">Lewati ke konten utama</a>
@@ -184,10 +184,20 @@
         </div>
 
         <div class="kontak-side">
-          <div class="preview-card" aria-labelledby="preview-title">
+          <div class="preview-card kontak-info">
+            <h2>Informasi Kontak</h2>
+            <dl class="info-list">
+              <div><dt>Jam layanan</dt><dd>Setiap hari, 08.00 - 23.00 WIB</dd></div>
+              <div><dt>Lokasi</dt><dd>Jl. Merdeka No. 12, Pekalongan, Jawa Tengah</dd></div>
+              <div><dt>WhatsApp</dt><dd><a href="https://wa.me/6288980173718" target="_blank" rel="noopener">0889-8017-3718</a></dd></div>
+            </dl>
+            <a class="cta-button" href="https://wa.me/6288980173718" target="_blank" rel="noopener">Chat WhatsApp</a>
+          </div>
+
+          <section class="preview-card" aria-labelledby="preview-title">
             <h2 id="preview-title">Preview Data</h2>
             <pre id="preview-form" aria-live="polite">Data form akan muncul setelah form valid dan tombol dikirim.</pre>
-          </div>
+          </section>
 
           <section class="preview-card preferensi-card" aria-labelledby="preferensi-title">
             <h2 id="preferensi-title">Preferensi Saya</h2>
@@ -220,7 +230,8 @@
         </div>
       </section>
 
-      <section class="form-card newsletter-card" aria-labelledby="newsletter-title">
+      <section class="newsletter" aria-labelledby="newsletter-title">
+        <div class="form-card newsletter-card">
         <h2 id="newsletter-title">Newsletter Ngopa Ngopi</h2>
         <p class="panel-note">Dapatkan info menu baru dan promo. Email terakhir yang Anda daftarkan diingat di browser ini.</p>
         <form id="form-newsletter" action="#" method="post" aria-labelledby="newsletter-title" novalidate>
@@ -244,6 +255,7 @@
             <button type="button" id="hapus-newsletter" class="ghost-button">Hapus Email Tersimpan</button>
           </div>
         </form>
+        </div>
       </section>
     </main>
 
